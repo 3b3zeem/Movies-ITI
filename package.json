@@ -3,8 +3,8 @@
   "version": "0.0.0",
   "scripts": {
     "ng": "ng",
-    "start": "ng serve",
-    "build": "ng build",
+    "start": "node init && ng serve",
+    "build": "node init && ng build",
     "watch": "ng build --watch --configuration development",
     "test": "ng test"
   },
@@ -21,7 +21,9 @@
     "@fortawesome/angular-fontawesome": "^1.0.0",
     "@fortawesome/fontawesome-free": "^6.7.2",
     "bootstrap": "^5.3.3",
+    "dotenv": "^8.2.0",
     "ngx-toastr": "^19.0.0",
+    "node-fetch": "^3.3.2",
     "rxjs": "~7.8.0",
     "swiper": "^11.2.2",
     "tslib": "^2.3.0",
